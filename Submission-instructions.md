@@ -1,0 +1,1 @@
+Use this [template repository](https://github.com/ac130kz/blockchain-hack-2023): click "Use this template" -> "Create a new repository" (NOTE: make sure it is set to "Public"), then feel free to work with your team in this new repository, fill out all the fields in square brackets prior to submission.
